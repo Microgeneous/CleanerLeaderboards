@@ -1,0 +1,27 @@
+{
+	"geode": "5.8.1",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081",
+		"android": "2.2081"
+	},
+	"id": "erymanthus.cleaner-leaderboards",
+	"name": "Cleaner Leaderboards",
+	"version": "v1.0.7",
+	"developer": "Erymanthus",
+	"description": "Refined Leaderboard UI (now with macOS \"support\"!)",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"compactCells": {
+			"name": "Compact Leaderboard Cells",
+			"type": "bool",
+			"default": true
+		}
+	},
+	"tags": [
+		"enhancement", "interface"
+	]
+}
