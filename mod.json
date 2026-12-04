@@ -8,7 +8,7 @@
 	},
 	"id": "erymanthus.cleaner-leaderboards",
 	"name": "Cleaner Leaderboards",
-	"version": "v1.0.7",
+	"version": "v1.0.8",
 	"developer": "Erymanthus",
 	"description": "Refined Leaderboard UI",
 	"dependencies": {
